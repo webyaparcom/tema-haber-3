@@ -846,7 +846,7 @@
       "name": "Değer Akordeon — ikonlu açılır değer listesi",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -1572,7 +1572,8 @@
           "tr": "Süreç adımları",
           "en": "Process steps",
           "ar": "خطوات العملية"
-        }
+        },
+        "stil": "yatay"
       },
       "data": [
         {
@@ -1927,7 +1928,11 @@
       "desing": {
         "max": "1200px",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "text": "var(--mx-site-text, #111318)",
+        "text": {
+          "tr": "İhbar ve haber gönderimleriniz doğrulanarak değerlendirilir.",
+          "en": "Tips and story submissions are assessed after verification.",
+          "ar": "تُقيَّم البلاغات والأخبار المرسلة بعد التحقق."
+        },
         "btn1Url": "haber-gonder",
         "btn2Url": "kunye",
         "number": "903420000000",
@@ -2146,7 +2151,7 @@
       "local": "body",
       "desing": {
         "img": "haber-gazete.webp",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "cerceve-ofset",
         "name": {
           "tr": "Nokta Haber",
@@ -3214,8 +3219,8 @@
     {
       "name": "Sayfa Yüzen — kısa bant üstünde yüzen içerik ve ikonlu menü kartları",
       "desing": {
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
-        "color": "var(--mx-site-text, #111318)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "stil": "yatay-kart",
         "height": "200",
         "opacity": "0.5",
@@ -3612,7 +3617,7 @@
     {
       "name": "İletişim Görsel Yanda — mekân fotoğrafı + kanallar",
       "desing": {
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "stil": "kartli",
         "name": {
           "tr": "Resmî bilgiler",
